@@ -1,6 +1,6 @@
 # dsh-guess — 输入框预测
 
-**模仿 Codex 的会话预测功能**做出来的 DeepSeek Harness 插件：在助手回复完成后、输入框为空时，模型会分析你的**用户画像**和**上下文**，预测你下一句最可能说什么，并用灰字把预测显示在聊天输入框中。按 **Tab** 即可接受并填入草稿（不会自动发送）。
+**灵感来自 Codex 的会话预测（conversation prediction）功能**的 DeepSeek Harness 插件：在助手回复完成后、输入框为空时，模型会分析你的**用户画像**和**上下文**，预测你下一句最可能说什么，并用灰字把预测显示在聊天输入框中。按 **Tab** 即可接受并填入草稿（不会自动发送）。
 
 它补全的不是代码，而是**你自己**的下一句话。
 
@@ -14,9 +14,9 @@
 
 ## 安装
 
-要求 DSH `>=0.2.2-rc.1 <0.4.0-0`（在 desktop 0.3.0-rc.2 上验证）。仓库地址：<https://gitcode.com/MWHAS/dsh-guess>。
+要求 DSH `>=0.2.2-rc.1 <0.4.0-0`（在 desktop 0.3.0-rc.2 上验证）。仓库地址：<https://gitcode.com/MWHAS/dsh-guess>（GitHub 镜像：<https://github.com/Mrmydon/dsh-guess>）。
 
-- 从 Git 仓库：在 DSH 插件管理器里安装 `git+https://gitcode.com/MWHAS/dsh-guess.git#<40 位提交哈希>`（DSH 的 git 源要求锁定到 `commit`）。
+- 从 Git 仓库：在 DSH 插件管理器里安装 `git+https://gitcode.com/MWHAS/dsh-guess.git#<40 位提交哈希>`（DSH 的 git 源要求锁定到 `commit`）。GitHub 镜像同理：`git+https://github.com/Mrmydon/dsh-guess.git#<commit>`。
 - 从 npm：发布后在插件管理器里按包名安装 `dsh-guess`。
 - 从本地仓库目录：用 DSH 插件管理器的「从本地目录安装」选择本目录，或使用 `plugin_manager` 的 `install_bundle`。
 - 安装后在「设置 → 插件」启用；总开关在「设置 → 通用 → 输入预测」。

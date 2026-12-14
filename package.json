@@ -1,7 +1,7 @@
 {
   "name": "dsh-guess",
-  "version": "0.2.0",
-  "description": "Codex-style next-message prediction for DeepSeek Harness: a one-shot model call reads the user's writing profile and the recent context, then shows the predicted next user message as ghost text above the composer. Press Tab to accept.",
+  "version": "0.2.1",
+  "description": "Next-message prediction for DeepSeek Harness, inspired by Codex's conversation prediction: a one-shot model call reads the user's writing profile and recent context, then shows the predicted next user message as ghost text above the composer. Press Tab to accept.",
   "keywords": [
     "dsh",
     "deepseek-harness",
@@ -9,7 +9,8 @@
     "composer",
     "ghost-text",
     "prediction",
-    "autocomplete"
+    "autocomplete",
+    "codex"
   ],
   "license": "MIT",
   "type": "module",
