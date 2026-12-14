@@ -1,0 +1,55 @@
+{
+  "name": "dsh-guess",
+  "version": "0.2.0",
+  "description": "Codex-style next-message prediction for DeepSeek Harness: a one-shot model call reads the user's writing profile and the recent context, then shows the predicted next user message as ghost text above the composer. Press Tab to accept.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "composer",
+    "ghost-text",
+    "prediction",
+    "autocomplete"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13",
+    "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib/*.js",
+    "src",
+    "prompt.txt",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE.lsfcy",
+    "LICENSE.wangxiaocuo"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.19.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

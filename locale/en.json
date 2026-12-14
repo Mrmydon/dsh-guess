@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Composer predictions",
+    "description": "After an assistant turn, the empty composer shows a dimmed prediction of the next user message; Tab accepts it into the draft without sending."
+  }
+}

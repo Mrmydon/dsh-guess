@@ -1,0 +1,6 @@
+# Bundle patch: installing this package by name inserts its loader row.
+# `dsh plugin --profile <name> add` and `plugin_manager` install_bundle both
+# apply this; do not also append the row to a profile patch by hand.
+- insert:
+    - id: dsh-guess
+      name: 'dsh-guess'
