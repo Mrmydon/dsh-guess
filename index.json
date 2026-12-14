@@ -5,8 +5,8 @@
     "zh": "dsh-guess 索引"
   },
   "description": {
-    "en": "Next-message prediction for DeepSeek Harness.",
-    "zh": "DeepSeek Harness 的输入框预测插件。"
+    "en": "Next-message prediction for DeepSeek Harness, inspired by Codex's conversation prediction.",
+    "zh": "DeepSeek Harness 的输入框预测插件，灵感来自 Codex 的会话预测功能。"
   },
   "plugins": [
     {
@@ -16,8 +16,8 @@
         "zh": "dsh-guess — 输入框预测"
       },
       "description": {
-        "en": "Codex-style next-message prediction: a model reads your writing profile and the recent context, then shows the message you are most likely to type next as ghost text in the composer. Press Tab to accept.",
-        "zh": "模仿 Codex 的会话预测功能：模型分析你的用户画像和上下文，预测你下一句最可能要说什么，以灰字显示在聊天输入框中，按 Tab 即可接受。"
+        "en": "Next-message prediction for DeepSeek Harness, inspired by Codex's conversation prediction: a model reads your writing profile and recent context, then shows your likely next message as ghost text in the composer. Press Tab to accept.",
+        "zh": "灵感来自 Codex 会话预测功能的 DeepSeek Harness 插件：模型分析你的用户画像和上下文，预测你下一句要说什么，以灰字显示在聊天输入框中，按 Tab 即可接受。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDb21wb3NlciBwcmVmaWxsIj4KICA8dGl0bGU+Q29tcG9zZXIgcHJlZmlsbDwvdGl0bGU+CiAgPCEtLSBBIHN1Z2dlc3RlZCBtZXNzYWdlIGJ1YmJsZSBkcm9wcGluZyBpbnRvIHRoZSBjb21wb3NlciBiYXIuCiAgICAgICBNaW50IHN0b2NrLCBpbmsgY29tcG9zZXIsIGNvcmFsIHNlbmQgZG90OiB0aGUgc2FtZSB0cmVhdG1lbnQgYXMgdGhlCiAgICAgICBTZXNzaW9uIFRyYXNoIGljb24sIGRyYXduIHRvIHJlYWQgYXQgdGhlIDM2IHB4IHBsdWdpbi1saXN0IHRpbGUuIC0tPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJjcC10aWxlIiB4MT0iOCIgeTE9IjAiIHgyPSIxMjAiIHkyPSIxMjgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjOENGOEQ4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBGQTU4NyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0iY3AtZ2xvdyIgY3g9IjM0IiBjeT0iMjAiIHI9IjgyIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIgc3RvcC1vcGFjaXR5PSIwLjQyIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJjcC1iYXIiIHgxPSIyMiIgeTE9IjgyIiB4Mj0iMTA2IiB5Mj0iMTEyIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzBEMjU0MCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNiIgc3RvcC1jb2xvcj0iIzA4MTQyNyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNDBBMTQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNwLWNvcmFsIiB4MT0iOTIiIHkxPSI5MSIgeDI9IjEwNCIgeTI9IjEwMyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGRjk1NjYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRDY0NTI5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJjcC1idWJibGUiIHgxPSI0MCIgeTE9IjMwIiB4Mj0iOTIiIHkyPSI2MiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQ0JGN0U5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSJ1cmwoI2NwLXRpbGUpIi8+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0idXJsKCNjcC1nbG93KSIvPgogIDxlbGxpcHNlIGN4PSI2NCIgY3k9IjExNSIgcng9IjMzIiByeT0iNC4yIiBmaWxsPSIjMDQzMDJBIiBvcGFjaXR5PSIwLjI2Ii8+CiAgPHJlY3QgeD0iMTgiIHk9IjgyIiB3aWR0aD0iOTIiIGhlaWdodD0iMzAiIHJ4PSIxNSIgZmlsbD0idXJsKCNjcC1iYXIpIi8+CiAgPHBhdGggZD0iTTMwIDk3IEg0NiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjQuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utb3BhY2l0eT0iMC4zMCIvPgogIDxjaXJjbGUgY3g9Ijk5IiBjeT0iOTciIHI9IjUiIGZpbGw9InVybCgjY3AtY29yYWwpIi8+CiAgPGcgdHJhbnNmb3JtPSJyb3RhdGUoLTYgNjQgNDUpIj4KICAgIDxyZWN0IHg9IjM2IiB5PSIyOCIgd2lkdGg9IjU2IiBoZWlnaHQ9IjM0IiByeD0iMTciIGZpbGw9InVybCgjY3AtYnViYmxlKSIvPgogICAgPHBhdGggZD0iTTQ2IDU5IEw0My41IDgzIFE0My4yIDg0LjggNDQuOSA4My44IEw1OSA2MS41IFoiIGZpbGw9InVybCgjY3AtYnViYmxlKSIvPgogICAgPHBhdGggZD0iTTQ3IDQ1IEg4MyIgc3Ryb2tlPSIjMEIxQzMwIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLW9wYWNpdHk9IjAuODQiLz4KICA8L2c+Cjwvc3ZnPgo=",
       "author": "MWHAS",
@@ -27,12 +27,12 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1797268074,
+          "version": "0.2.1",
+          "publishTimestamp": 1797269289,
           "source": {
             "type": "git",
             "url": "https://gitcode.com/MWHAS/dsh-guess",
-            "commit": "ef34a5542e60401d57b24bbff0c405eca94a7b34"
+            "commit": "1ff1dcb810489dee91666b17c450cc3bc4a199a2"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.4.0-0"
