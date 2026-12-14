@@ -13,6 +13,15 @@
   ],
   "license": "MIT",
   "type": "module",
+  "author": "MWHAS",
+  "homepage": "https://gitcode.com/MWHAS/dsh-guess",
+  "repository": {
+    "type": "git",
+    "url": "https://gitcode.com/MWHAS/dsh-guess.git"
+  },
+  "bugs": {
+    "url": "https://gitcode.com/MWHAS/dsh-guess/issues"
+  },
   "engines": {
     "node": ">=22.13",
     "dsh": ">=0.2.2-rc.1 <0.4.0-0"

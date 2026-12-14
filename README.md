@@ -14,9 +14,10 @@
 
 ## 安装
 
-要求 DSH `>=0.2.2-rc.1 <0.4.0-0`（在 desktop 0.3.0-rc.2 上验证）。
+要求 DSH `>=0.2.2-rc.1 <0.4.0-0`（在 desktop 0.3.0-rc.2 上验证）。仓库地址：<https://gitcode.com/MWHAS/dsh-guess>。
 
-- 从 npm：`dsh plugin add dsh-guess`
+- 从 Git 仓库：在 DSH 插件管理器里安装 `git+https://gitcode.com/MWHAS/dsh-guess.git#<40 位提交哈希>`（DSH 的 git 源要求锁定到 `commit`）。
+- 从 npm：发布后在插件管理器里按包名安装 `dsh-guess`。
 - 从本地仓库目录：用 DSH 插件管理器的「从本地目录安装」选择本目录，或使用 `plugin_manager` 的 `install_bundle`。
 - 安装后在「设置 → 插件」启用；总开关在「设置 → 通用 → 输入预测」。
 
