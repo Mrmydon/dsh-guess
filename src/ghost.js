@@ -223,8 +223,10 @@
         return
       }
       if (event.key.length === 1 && !event.ctrlKey && !event.metaKey && !event.altKey) {
+        // Typing only hides the ghost so the user can see their own draft.
+        // It is NOT a dismissal: once the draft is emptied again the
+        // React layer restores the same prediction.
         hide()
-        if (opts.onDismiss) opts.onDismiss()
       }
     }
 
@@ -254,7 +256,6 @@
     function onCompositionStart() {
       if (!shown) return
       hide()
-      if (opts.onDismiss) opts.onDismiss()
     }
 
     var observer = typeof global.ResizeObserver === 'function' ? new global.ResizeObserver(render) : null

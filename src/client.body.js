@@ -194,9 +194,7 @@
         const value = String(text || suggestionRef.current || '').trim()
         if (value === '') return
         abort()
-        dismissedRef.current = true
         setSuggestion(null)
-        lastSuggestionRef.current = null
         hideGhost()
         if (typeof inputActions.insertText === 'function') {
           const span = typeof inputActions.captureInsertion === 'function' ? inputActions.captureInsertion() : undefined

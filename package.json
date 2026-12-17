@@ -1,6 +1,6 @@
 {
   "name": "dsh-guess",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Next-message prediction for DeepSeek Harness, inspired by Codex's conversation prediction: a one-shot model call reads the user's writing profile and recent context, then shows the predicted next user message as ghost text above the composer. Press Tab to accept.",
   "keywords": [
     "dsh",
@@ -14,6 +14,9 @@
   ],
   "license": "MIT",
   "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
   "author": "MWHAS",
   "homepage": "https://gitcode.com/MWHAS/dsh-guess",
   "repository": {
@@ -37,6 +40,7 @@
   "files": [
     "index.js",
     "client.js",
+    "build.mjs",
     "cordis.patch.yml",
     "lib/*.js",
     "src",

@@ -10,11 +10,11 @@
 - **上下文**：最近 8 轮 user/assistant 对话、首批任务锚点、最近一次工具调用的名称/目标/结果。
 - **跟随你的声音**：提示词要求模型以「用户本人在接着打字」的身份来写，而不是助手的口吻；长度跟随你的习惯和当下话题——平时写得短就预测短句，该写大段提示词时也可以写长。
 - **不污染会话**：预测是一次独立的一次性模型调用，不写入会话记录、不进入上下文窗口（但会按 token 计费）。
-- **安静地出现**：预测只在你停止输入、输入框为空、助手完成回复后生成；按 Tab 接受，按 Esc 可忽略，继续打字则自动隐藏。
+- **安静地出现，也不会消失**：预测只在你停止输入、输入框为空、助手完成回复后生成；按 Tab 接受，按 Esc 可忽略，继续打字时自动隐藏——但**只要把输入框清空（包括 Tab 填入后又全部删掉），同一条预测会重新显示**，不会退回系统默认的占位文字。
 
 ## 安装
 
-要求 DSH `>=0.2.2-rc.1 <0.4.0-0`（在 desktop 0.3.0-rc.2 上验证）。仓库地址：<https://gitcode.com/MWHAS/dsh-guess>（GitHub 镜像：<https://github.com/Mrmydon/dsh-guess>）。
+要求 DSH `>=0.2.2-rc.1 <0.4.0-0`（已在 desktop 0.3.0-rc.2、0.3.0-rc.3 上验证）。仓库地址：<https://gitcode.com/MWHAS/dsh-guess>（GitHub 镜像：<https://github.com/Mrmydon/dsh-guess>）。
 
 - 从 Git 仓库：在 DSH 插件管理器里安装 `git+https://gitcode.com/MWHAS/dsh-guess.git#<40 位提交哈希>`（DSH 的 git 源要求锁定到 `commit`）。GitHub 镜像同理：`git+https://github.com/Mrmydon/dsh-guess.git#<commit>`。
 - 从 npm：发布后在插件管理器里按包名安装 `dsh-guess`。
@@ -81,7 +81,7 @@
 
 - `index.js`：宿主半，Config schema 与启动。
 - `lib/`：`http.js`（路由与 CSRF）、`predictions.js`（缓存/节流/去重）、`generate.js`（一次性模型调用）、`prompt.js`（用户画像与上下文打包）、`config.js`、`diag.js`。
-- `src/`：客户端源码（`client.head.js` + `ghost.js` + `client.body.js`），`client.js` 是拼接后的客户端 bundle。
+- `src/`：客户端源码（`client.head.js` + `ghost.js` + `client.body.js`）；`client.js` 是三者拼接后的客户端 bundle，改了 `src/` 后执行 `npm run build`（即 `node build.mjs`）重新生成。
 - `prompt.txt`：预测提示词（可热改）。
 - `locale/`：中英文界面文案；`icon.svg`、`cordis.patch.yml`。
 
