@@ -27,12 +27,12 @@
       },
       "versions": [
         {
-          "version": "0.2.2",
-          "publishTimestamp": 1797490085,
+          "version": "0.2.3",
+          "publishTimestamp": 1797589353,
           "source": {
             "type": "git",
             "url": "https://gitcode.com/MWHAS/dsh-guess",
-            "commit": "3fe2eadd1037d3b52afd976faea8586452619216"
+            "commit": "b9d5b1479f12df97ba3315ef4f97ab4d6343ce06"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.4.0-0"
