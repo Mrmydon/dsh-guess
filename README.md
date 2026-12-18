@@ -14,7 +14,7 @@
 
 ## 安装
 
-要求 DSH `>=0.2.2-rc.1 <0.4.0-0`（已在 desktop 0.3.0-rc.2、0.3.0-rc.3 上验证）。仓库地址：<https://gitcode.com/MWHAS/dsh-guess>（GitHub 镜像：<https://github.com/Mrmydon/dsh-guess>）。
+要求 DSH `>=0.2.2-rc.1 <0.4.0-0`（已在 desktop 0.3.0-rc.2、0.3.0-rc.3、0.3.0-rc.4 上验证）。仓库地址：<https://gitcode.com/MWHAS/dsh-guess>（GitHub 镜像：<https://github.com/Mrmydon/dsh-guess>）。
 
 - 从 Git 仓库：在 DSH 插件管理器里安装 `git+https://gitcode.com/MWHAS/dsh-guess.git#<40 位提交哈希>`（DSH 的 git 源要求锁定到 `commit`）。GitHub 镜像同理：`git+https://github.com/Mrmydon/dsh-guess.git#<commit>`。
 - 从 npm：发布后在插件管理器里按包名安装 `dsh-guess`。
